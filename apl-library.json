@@ -3,7 +3,7 @@
  "package": "captcha",
  "version": "1.0.0",
  "title": "مكتبة captcha للغة APL",
- "description": "مكتبة captcha للغة APL. كلمات عربية للغة APL تلف حزمة captcha.",
+ "description": "توليد كابتشا صوتية وصورية بأسماء عربية: الضوضاء والصمت وتوليد الصورة.",
  "entry": "captcha_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
